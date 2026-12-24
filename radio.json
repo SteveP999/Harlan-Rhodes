@@ -2,18 +2,12 @@
   "artist": "Harlan Rhodes",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "PAIN",
+    "title": "I Freeze",
     "artist": "Harlan Rhodes",
     "album": "Ashes and Rain",
-    "cover": "images/covers/harlan-rhodes-pain-cover.png",
-    "audioSrc": "https://www.dropbox.com/scl/fi/splb0tlcd7e2puzid5vdc/harlan-rhodes-pain-mp3.mp3?rlkey=v69cvbfw4xpqvr1nzkzm3nisl&raw=1",
-    "videos": [
-      {
-        "title": "PAIN",
-        "youtube": "https://youtu.be/mlcc5b50KJ8",
-        "order": 1
-      }
-    ]
+    "cover": "images/covers/harlan-rhodes-i-freeze-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/bohg5p3dcen1cznlrhvzv/harlan-rhodes-i-freeze-MP3-mastered.mp3?rlkey=g3brze3ltmmcfwm31ztcqd2lq&raw=1",
+    "videos": []
   },
   "tracks": [
     {
@@ -24,8 +18,8 @@
       "audioSrc": "https://www.dropbox.com/scl/fi/splb0tlcd7e2puzid5vdc/harlan-rhodes-pain-mp3.mp3?rlkey=v69cvbfw4xpqvr1nzkzm3nisl&raw=1",
       "videos": [
         {
-          "title": "PAIN",
-          "youtube": "https://youtu.be/mlcc5b50KJ8",
+          "youtube": "https://youtu.be/mlcc5b50KJ8?si=IN1mLYZqz4Vd6vXV",
+          "title": "Official Video",
           "order": 1
         }
       ]
@@ -36,7 +30,13 @@
       "album": "Ashes and Rain",
       "cover": "images/covers/harlan-rhodes-cigarette-halo-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/x7qqtykpvziwg2v4ozayh/harlan-rhodes-cigarette-halo-mp3.mp3?rlkey=908gauwb870me9gsnjhjvzetf&raw=1",
-      "videos": []
+      "videos": [
+        {
+          "youtube": "https://youtu.be/GaI91b08BoQ?si=CBzmDRq_CrNeucqh",
+          "title": "Official Video",
+          "order": 1
+        }
+      ]
     }
   ]
 }

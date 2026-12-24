@@ -15,8 +15,8 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/splb0tlcd7e2puzid5vdc/harlan-rhodes-pain-mp3.mp3?rlkey=v69cvbfw4xpqvr1nzkzm3nisl&raw=1",
     "videos": [
       {
-        "title": "PAIN",
-        "youtube": "https://youtu.be/mlcc5b50KJ8",
+        "youtube": "https://youtu.be/mlcc5b50KJ8?si=IN1mLYZqz4Vd6vXV",
+        "title": "Official Video",
         "order": 1
       }
     ],
@@ -24,7 +24,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "harlan-rhodes-cigarette-halo",
@@ -40,12 +44,22 @@
     "cover": "images/covers/harlan-rhodes-cigarette-halo-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/x7qqtykpvziwg2v4ozayh/harlan-rhodes-cigarette-halo-mp3.mp3?rlkey=908gauwb870me9gsnjhjvzetf&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/x7qqtykpvziwg2v4ozayh/harlan-rhodes-cigarette-halo-mp3.mp3?rlkey=908gauwb870me9gsnjhjvzetf&raw=1",
-    "videos": [],
+    "videos": [
+      {
+        "youtube": "https://youtu.be/GaI91b08BoQ?si=CBzmDRq_CrNeucqh",
+        "title": "Official Video",
+        "order": 1
+      }
+    ],
     "includeOnRadio": true,
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "harlan-rhodes-dead-man-walking",
@@ -55,7 +69,7 @@
     "album": "Ashes and Rain",
     "trackNumber": 3,
     "albumOrder": 3,
-    "albumCover": "",
+    "albumCover": "images/covers/harlan-rhodes-ashes-and-rain-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/harlan-rhodes-dead-man-walking-cover.png",
@@ -66,7 +80,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "harlan-rhodes-i-freeze",
@@ -76,7 +94,7 @@
     "album": "Ashes and Rain",
     "trackNumber": 4,
     "albumOrder": 4,
-    "albumCover": "",
+    "albumCover": "images/covers/harlan-rhodes-ashes-and-rain-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/harlan-rhodes-i-freeze-cover.png",
@@ -87,6 +105,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
